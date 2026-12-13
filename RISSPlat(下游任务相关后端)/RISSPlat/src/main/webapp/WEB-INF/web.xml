@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" id="WebApp_ID" version="2.5">
+  <servlet>
+    <description></description>
+    <display-name>CodeAnalyzeS</display-name>
+    <servlet-name>CodeAnalyzeS</servlet-name>
+    <servlet-class>web.CodeAnalyzeS</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CodeAnalyzeS</servlet-name>
+    <url-pattern>/CodeAnalyzeS</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>VulDetectS</display-name>
+    <servlet-name>VulDetectS</servlet-name>
+    <servlet-class>web.VulDetectS</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>VulDetectS</servlet-name>
+    <url-pattern>/VulDetectS</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>ProcessByLLMS</display-name>
+    <servlet-name>ProcessByLLMS</servlet-name>
+    <servlet-class>web.ProcessByLLMS</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ProcessByLLMS</servlet-name>
+    <url-pattern>/ProcessByLLMS</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>TestS</display-name>
+    <servlet-name>TestS</servlet-name>
+    <servlet-class>web.TestS</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TestS</servlet-name>
+    <url-pattern>/TestS</url-pattern>
+  </servlet-mapping>
+</web-app>
